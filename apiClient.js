@@ -5,7 +5,7 @@ class ApiClient {
   constructor(baseURL) {
     this.client = axios.create({
       baseURL,
-      timeout: 5000,
+      timeout: 500550,
     });
   }
 
